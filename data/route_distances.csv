@@ -1,0 +1,161 @@
+city,start,destination,network_policy,route,route_id,network_m,connector_m,total_miles
+Phoenix,Roosevelt St near 5th Ave,Harmon Library,source_graph,shortest,phoenix:source_graph:origin_27:hrn_71:shortest,3037.66,46.47,1.9164
+Phoenix,Roosevelt St near 5th Ave,Harmon Library,source_graph,alternative,phoenix:source_graph:origin_27:hrn_71:alternative,3137.64,46.47,1.9785
+Phoenix,Roosevelt St near 5th Ave,Downtown Family Health Clinic,source_graph,shortest,phoenix:source_graph:origin_27:hrn_145:shortest,2338.93,49.41,1.4841
+Phoenix,Roosevelt St near 5th Ave,Downtown Family Health Clinic,source_graph,alternative,phoenix:source_graph:origin_27:hrn_145:alternative,2344.13,49.41,1.4873
+Phoenix,Roosevelt St near 5th Ave,Burton Barr Central Library,source_graph,shortest,phoenix:source_graph:origin_27:hrn_292:shortest,1562.98,51.81,1.0034
+Phoenix,Roosevelt St near 5th Ave,Burton Barr Central Library,source_graph,alternative,phoenix:source_graph:origin_27:hrn_292:alternative,1781.68,51.81,1.1393
+Phoenix,Roosevelt St near 5th Ave,Mitchell Clinic,source_graph,shortest,phoenix:source_graph:origin_27:hrn_355:shortest,4034.04,13.71,2.5152
+Phoenix,Roosevelt St near 5th Ave,Mitchell Clinic,source_graph,alternative,phoenix:source_graph:origin_27:hrn_355:alternative,4651.96,13.71,2.8991
+Phoenix,Roosevelt St near 5th Ave,Valle del Sol South Phoenix,source_graph,shortest,phoenix:source_graph:origin_27:hrn_519:shortest,3197.63,66.09,2.028
+Phoenix,Roosevelt St near 5th Ave,Valle del Sol South Phoenix,source_graph,alternative,phoenix:source_graph:origin_27:hrn_519:alternative,3354.48,66.09,2.1254
+Phoenix,Roosevelt St near 5th Ave,Phoenix Dining room,source_graph,shortest,phoenix:source_graph:origin_27:hrn_559:shortest,2248.93,51.38,1.4293
+Phoenix,Roosevelt St near 5th Ave,Phoenix Dining room,source_graph,alternative,phoenix:source_graph:origin_27:hrn_559:alternative,2266.41,51.38,1.4402
+Phoenix,Roosevelt St near 5th Ave,20 W. Jackson seasonal respite center,source_graph,shortest,phoenix:source_graph:origin_27:supplement_jackson_2026:shortest,2504.73,39.31,1.5808
+Phoenix,Roosevelt St near 5th Ave,20 W. Jackson seasonal respite center,source_graph,alternative,phoenix:source_graph:origin_27:supplement_jackson_2026:alternative,2551.72,39.31,1.61
+Phoenix,Roosevelt St near 5th Ave,Justa Center — city-documented afternoon cooling,source_graph,shortest,phoenix:source_graph:origin_27:supplement_justa_2026:shortest,1942.33,46.68,1.2359
+Phoenix,Roosevelt St near 5th Ave,Justa Center — city-documented afternoon cooling,source_graph,alternative,phoenix:source_graph:origin_27:supplement_justa_2026:alternative,1948.87,46.68,1.24
+Phoenix,Near 24th St & Thomas Rd,Harmon Library,source_graph,shortest,phoenix:source_graph:origin_60:hrn_71:shortest,9344.58,46.47,5.8353
+Phoenix,Near 24th St & Thomas Rd,Harmon Library,source_graph,alternative,phoenix:source_graph:origin_60:hrn_71:alternative,9443.36,46.47,5.8967
+Phoenix,Near 24th St & Thomas Rd,Downtown Family Health Clinic,source_graph,shortest,phoenix:source_graph:origin_60:hrn_145:shortest,9110.11,49.41,5.6915
+Phoenix,Near 24th St & Thomas Rd,Downtown Family Health Clinic,source_graph,alternative,phoenix:source_graph:origin_60:hrn_145:alternative,9135.13,49.41,5.707
+Phoenix,Near 24th St & Thomas Rd,Burton Barr Central Library,source_graph,shortest,phoenix:source_graph:origin_60:hrn_292:shortest,5885.27,51.81,3.6891
+Phoenix,Near 24th St & Thomas Rd,Burton Barr Central Library,source_graph,alternative,phoenix:source_graph:origin_60:hrn_292:alternative,6396.9,51.81,4.007
+Phoenix,Near 24th St & Thomas Rd,Mitchell Clinic,source_graph,shortest,phoenix:source_graph:origin_60:hrn_355:shortest,4677.0,13.71,2.9147
+Phoenix,Near 24th St & Thomas Rd,Mitchell Clinic,source_graph,alternative,phoenix:source_graph:origin_60:hrn_355:alternative,4848.94,13.71,3.0215
+Phoenix,Near 24th St & Thomas Rd,Valle del Sol South Phoenix,source_graph,shortest,phoenix:source_graph:origin_60:hrn_519:shortest,8926.18,66.09,5.5875
+Phoenix,Near 24th St & Thomas Rd,Valle del Sol South Phoenix,source_graph,alternative,phoenix:source_graph:origin_60:hrn_519:alternative,9077.45,66.09,5.6815
+Phoenix,Near 24th St & Thomas Rd,Phoenix Dining room,source_graph,shortest,phoenix:source_graph:origin_60:hrn_559:shortest,9019.04,51.38,5.6361
+Phoenix,Near 24th St & Thomas Rd,Phoenix Dining room,source_graph,alternative,phoenix:source_graph:origin_60:hrn_559:alternative,9057.67,51.38,5.6601
+Phoenix,Near 24th St & Thomas Rd,20 W. Jackson seasonal respite center,source_graph,shortest,phoenix:source_graph:origin_60:supplement_jackson_2026:shortest,7913.88,39.31,4.9419
+Phoenix,Near 24th St & Thomas Rd,20 W. Jackson seasonal respite center,source_graph,alternative,phoenix:source_graph:origin_60:supplement_jackson_2026:alternative,7964.42,39.31,4.9733
+Phoenix,Near 24th St & Thomas Rd,Justa Center — city-documented afternoon cooling,source_graph,shortest,phoenix:source_graph:origin_60:supplement_justa_2026:shortest,8716.07,46.68,5.4449
+Phoenix,Near 24th St & Thomas Rd,Justa Center — city-documented afternoon cooling,source_graph,alternative,phoenix:source_graph:origin_60:supplement_justa_2026:alternative,8738.41,46.68,5.4588
+Phoenix,East Buckeye Rd near 24th St,Harmon Library,source_graph,shortest,phoenix:source_graph:origin_56:hrn_71:shortest,4682.65,46.47,2.9385
+Phoenix,East Buckeye Rd near 24th St,Harmon Library,source_graph,alternative,phoenix:source_graph:origin_56:hrn_71:alternative,5312.81,46.47,3.3301
+Phoenix,East Buckeye Rd near 24th St,Downtown Family Health Clinic,source_graph,shortest,phoenix:source_graph:origin_56:hrn_145:shortest,6171.06,49.41,3.8652
+Phoenix,East Buckeye Rd near 24th St,Downtown Family Health Clinic,source_graph,alternative,phoenix:source_graph:origin_56:hrn_145:alternative,7453.27,49.41,4.662
+Phoenix,East Buckeye Rd near 24th St,Burton Barr Central Library,source_graph,shortest,phoenix:source_graph:origin_56:hrn_292:shortest,6840.45,51.81,4.2827
+Phoenix,East Buckeye Rd near 24th St,Burton Barr Central Library,source_graph,alternative,phoenix:source_graph:origin_56:hrn_292:alternative,7728.9,51.81,4.8347
+Phoenix,East Buckeye Rd near 24th St,Mitchell Clinic,source_graph,shortest,phoenix:source_graph:origin_56:hrn_355:shortest,9339.99,13.71,5.8121
+Phoenix,East Buckeye Rd near 24th St,Mitchell Clinic,source_graph,alternative,phoenix:source_graph:origin_56:hrn_355:alternative,9742.28,13.71,6.0621
+Phoenix,East Buckeye Rd near 24th St,Valle del Sol South Phoenix,source_graph,shortest,phoenix:source_graph:origin_56:hrn_519:shortest,4264.25,66.09,2.6907
+Phoenix,East Buckeye Rd near 24th St,Valle del Sol South Phoenix,source_graph,alternative,phoenix:source_graph:origin_56:hrn_519:alternative,4703.63,66.09,2.9638
+Phoenix,East Buckeye Rd near 24th St,Phoenix Dining room,source_graph,shortest,phoenix:source_graph:origin_56:hrn_559:shortest,6050.59,51.38,3.7916
+Phoenix,East Buckeye Rd near 24th St,Phoenix Dining room,source_graph,alternative,phoenix:source_graph:origin_56:hrn_559:alternative,7375.91,51.38,4.6151
+Phoenix,East Buckeye Rd near 24th St,20 W. Jackson seasonal respite center,source_graph,shortest,phoenix:source_graph:origin_56:supplement_jackson_2026:shortest,4932.28,39.31,3.0892
+Phoenix,East Buckeye Rd near 24th St,20 W. Jackson seasonal respite center,source_graph,alternative,phoenix:source_graph:origin_56:supplement_jackson_2026:alternative,6250.54,39.31,3.9083
+Phoenix,East Buckeye Rd near 24th St,Justa Center — city-documented afternoon cooling,source_graph,shortest,phoenix:source_graph:origin_56:supplement_justa_2026:shortest,6369.34,46.68,3.9867
+Phoenix,East Buckeye Rd near 24th St,Justa Center — city-documented afternoon cooling,source_graph,alternative,phoenix:source_graph:origin_56:supplement_justa_2026:alternative,7064.88,46.68,4.4189
+Phoenix,West Buckeye Rd near 23rd Ave,Harmon Library,source_graph,shortest,phoenix:source_graph:origin_5:hrn_71:shortest,2807.83,46.47,1.7736
+Phoenix,West Buckeye Rd near 23rd Ave,Harmon Library,source_graph,alternative,phoenix:source_graph:origin_5:hrn_71:alternative,3462.59,46.47,2.1804
+Phoenix,West Buckeye Rd near 23rd Ave,Downtown Family Health Clinic,source_graph,shortest,phoenix:source_graph:origin_5:hrn_145:shortest,3098.18,49.41,1.9558
+Phoenix,West Buckeye Rd near 23rd Ave,Downtown Family Health Clinic,source_graph,alternative,phoenix:source_graph:origin_5:hrn_145:alternative,3334.77,49.41,2.1028
+Phoenix,West Buckeye Rd near 23rd Ave,Burton Barr Central Library,source_graph,shortest,phoenix:source_graph:origin_5:hrn_292:shortest,6476.06,51.81,4.0562
+Phoenix,West Buckeye Rd near 23rd Ave,Burton Barr Central Library,source_graph,alternative,phoenix:source_graph:origin_5:hrn_292:alternative,6970.68,51.81,4.3636
+Phoenix,West Buckeye Rd near 23rd Ave,Mitchell Clinic,source_graph,shortest,phoenix:source_graph:origin_5:hrn_355:shortest,9043.31,13.71,5.6278
+Phoenix,West Buckeye Rd near 23rd Ave,Mitchell Clinic,source_graph,alternative,phoenix:source_graph:origin_5:hrn_355:alternative,9151.75,13.71,5.6952
+Phoenix,West Buckeye Rd near 23rd Ave,Valle del Sol South Phoenix,source_graph,shortest,phoenix:source_graph:origin_5:hrn_519:shortest,3415.12,66.09,2.1631
+Phoenix,West Buckeye Rd near 23rd Ave,Valle del Sol South Phoenix,source_graph,alternative,phoenix:source_graph:origin_5:hrn_519:alternative,4021.53,66.09,2.5399
+Phoenix,West Buckeye Rd near 23rd Ave,Phoenix Dining room,source_graph,shortest,phoenix:source_graph:origin_5:hrn_559:shortest,3218.64,51.38,2.0319
+Phoenix,West Buckeye Rd near 23rd Ave,Phoenix Dining room,source_graph,alternative,phoenix:source_graph:origin_5:hrn_559:alternative,3424.08,51.38,2.1596
+Phoenix,West Buckeye Rd near 23rd Ave,20 W. Jackson seasonal respite center,source_graph,shortest,phoenix:source_graph:origin_5:supplement_jackson_2026:shortest,4449.94,39.31,2.7895
+Phoenix,West Buckeye Rd near 23rd Ave,20 W. Jackson seasonal respite center,source_graph,alternative,phoenix:source_graph:origin_5:supplement_jackson_2026:alternative,4567.86,39.31,2.8628
+Phoenix,West Buckeye Rd near 23rd Ave,Justa Center — city-documented afternoon cooling,source_graph,shortest,phoenix:source_graph:origin_5:supplement_justa_2026:shortest,3325.53,46.68,2.0954
+Phoenix,West Buckeye Rd near 23rd Ave,Justa Center — city-documented afternoon cooling,source_graph,alternative,phoenix:source_graph:origin_5:supplement_justa_2026:alternative,3332.09,46.68,2.0995
+Phoenix,West Thomas Rd near 23rd Ave,Harmon Library,source_graph,shortest,phoenix:source_graph:origin_6:hrn_71:shortest,6746.06,46.47,4.2207
+Phoenix,West Thomas Rd near 23rd Ave,Harmon Library,source_graph,alternative,phoenix:source_graph:origin_6:hrn_71:alternative,7585.7,46.47,4.7424
+Phoenix,West Thomas Rd near 23rd Ave,Downtown Family Health Clinic,source_graph,shortest,phoenix:source_graph:origin_6:hrn_145:shortest,5192.77,49.41,3.2573
+Phoenix,West Thomas Rd near 23rd Ave,Downtown Family Health Clinic,source_graph,alternative,phoenix:source_graph:origin_6:hrn_145:alternative,5900.23,49.41,3.6969
+Phoenix,West Thomas Rd near 23rd Ave,Burton Barr Central Library,source_graph,shortest,phoenix:source_graph:origin_6:hrn_292:shortest,5147.86,51.81,3.2309
+Phoenix,West Thomas Rd near 23rd Ave,Burton Barr Central Library,source_graph,alternative,phoenix:source_graph:origin_6:hrn_292:alternative,5286.13,51.81,3.3168
+Phoenix,West Thomas Rd near 23rd Ave,Mitchell Clinic,source_graph,shortest,phoenix:source_graph:origin_6:hrn_355:shortest,4175.88,13.71,2.6033
+Phoenix,West Thomas Rd near 23rd Ave,Mitchell Clinic,source_graph,alternative,phoenix:source_graph:origin_6:hrn_355:alternative,4453.49,13.71,2.7758
+Phoenix,West Thomas Rd near 23rd Ave,Valle del Sol South Phoenix,source_graph,shortest,phoenix:source_graph:origin_6:hrn_519:shortest,7347.55,66.09,4.6066
+Phoenix,West Thomas Rd near 23rd Ave,Valle del Sol South Phoenix,source_graph,alternative,phoenix:source_graph:origin_6:hrn_519:alternative,8154.22,66.09,5.1079
+Phoenix,West Thomas Rd near 23rd Ave,Phoenix Dining room,source_graph,shortest,phoenix:source_graph:origin_6:hrn_559:shortest,5313.23,51.38,3.3334
+Phoenix,West Thomas Rd near 23rd Ave,Phoenix Dining room,source_graph,alternative,phoenix:source_graph:origin_6:hrn_559:alternative,6029.42,51.38,3.7784
+Phoenix,West Thomas Rd near 23rd Ave,20 W. Jackson seasonal respite center,source_graph,shortest,phoenix:source_graph:origin_6:supplement_jackson_2026:shortest,6680.51,39.31,4.1755
+Phoenix,West Thomas Rd near 23rd Ave,20 W. Jackson seasonal respite center,source_graph,alternative,phoenix:source_graph:origin_6:supplement_jackson_2026:alternative,7342.94,39.31,4.5871
+Phoenix,West Thomas Rd near 23rd Ave,Justa Center — city-documented afternoon cooling,source_graph,shortest,phoenix:source_graph:origin_6:supplement_justa_2026:shortest,5043.13,46.68,3.1627
+Phoenix,West Thomas Rd near 23rd Ave,Justa Center — city-documented afternoon cooling,source_graph,alternative,phoenix:source_graph:origin_6:supplement_justa_2026:alternative,5881.47,46.68,3.6836
+Phoenix,East Roosevelt St near 16th St,Harmon Library,source_graph,shortest,phoenix:source_graph:origin_46:hrn_71:shortest,5380.82,46.47,3.3724
+Phoenix,East Roosevelt St near 16th St,Harmon Library,source_graph,alternative,phoenix:source_graph:origin_46:hrn_71:alternative,5584.14,46.47,3.4987
+Phoenix,East Roosevelt St near 16th St,Downtown Family Health Clinic,source_graph,shortest,phoenix:source_graph:origin_46:hrn_145:shortest,5072.59,49.41,3.1827
+Phoenix,East Roosevelt St near 16th St,Downtown Family Health Clinic,source_graph,alternative,phoenix:source_graph:origin_46:hrn_145:alternative,5300.97,49.41,3.3246
+Phoenix,East Roosevelt St near 16th St,Burton Barr Central Library,source_graph,shortest,phoenix:source_graph:origin_46:hrn_292:shortest,2761.14,51.81,1.7479
+Phoenix,East Roosevelt St near 16th St,Burton Barr Central Library,source_graph,alternative,phoenix:source_graph:origin_46:hrn_292:alternative,3116.9,51.81,1.9689
+Phoenix,East Roosevelt St near 16th St,Mitchell Clinic,source_graph,shortest,phoenix:source_graph:origin_46:hrn_355:shortest,5214.62,13.71,3.2487
+Phoenix,East Roosevelt St near 16th St,Mitchell Clinic,source_graph,alternative,phoenix:source_graph:origin_46:hrn_355:alternative,5574.71,13.71,3.4725
+Phoenix,East Roosevelt St near 16th St,Valle del Sol South Phoenix,source_graph,shortest,phoenix:source_graph:origin_46:hrn_519:shortest,4992.77,66.09,3.1434
+Phoenix,East Roosevelt St near 16th St,Valle del Sol South Phoenix,source_graph,alternative,phoenix:source_graph:origin_46:hrn_519:alternative,5239.1,66.09,3.2965
+Phoenix,East Roosevelt St near 16th St,Phoenix Dining room,source_graph,shortest,phoenix:source_graph:origin_46:hrn_559:shortest,4981.53,51.38,3.1273
+Phoenix,East Roosevelt St near 16th St,Phoenix Dining room,source_graph,alternative,phoenix:source_graph:origin_46:hrn_559:alternative,5223.5,51.38,3.2777
+Phoenix,East Roosevelt St near 16th St,20 W. Jackson seasonal respite center,source_graph,shortest,phoenix:source_graph:origin_46:supplement_jackson_2026:shortest,3886.99,39.31,2.4397
+Phoenix,East Roosevelt St near 16th St,20 W. Jackson seasonal respite center,source_graph,alternative,phoenix:source_graph:origin_46:supplement_jackson_2026:alternative,4104.65,39.31,2.5749
+Phoenix,East Roosevelt St near 16th St,Justa Center — city-documented afternoon cooling,source_graph,shortest,phoenix:source_graph:origin_46:supplement_justa_2026:shortest,4678.56,46.68,2.9361
+Phoenix,East Roosevelt St near 16th St,Justa Center — city-documented afternoon cooling,source_graph,alternative,phoenix:source_graph:origin_46:supplement_justa_2026:alternative,4904.25,46.68,3.0764
+Tempe,Broadway & Dorsey,Rural & Southern,footpaths,shortest,tempe:footpaths:origin:rural_southern:shortest,2327.71,0,1.4464
+Tempe,Broadway & Dorsey,Rural & Southern,footpaths,alternative,tempe:footpaths:origin:rural_southern:alternative,2433.46,0,1.5121
+Tempe,Broadway & Dorsey,Dorsey & Apache,footpaths,shortest,tempe:footpaths:origin:dorsey_apache:shortest,2325.19,0,1.4448
+Tempe,Broadway & Dorsey,Dorsey & Apache,footpaths,alternative,tempe:footpaths:origin:dorsey_apache:alternative,2360.22,0,1.4666
+Tempe,Broadway & Dorsey,Broadway & McClintock,footpaths,shortest,tempe:footpaths:origin:broadway_mcclintock:shortest,818.65,0,0.5087
+Tempe,Broadway & Dorsey,Broadway & McClintock,footpaths,alternative,tempe:footpaths:origin:broadway_mcclintock:alternative,870.77,0,0.5411
+Tempe,Broadway & Dorsey,Church of the Epiphany,footpaths,shortest,tempe:footpaths:origin:tempe_epiphany_point:shortest,2727.69,14.13,1.7037
+Tempe,Broadway & Dorsey,Church of the Epiphany,footpaths,alternative,tempe:footpaths:origin:tempe_epiphany_point:alternative,2965.56,14.13,1.8515
+Tempe,Rural & Southern,Broadway & Dorsey,footpaths,shortest,tempe:footpaths:rural_southern:origin:shortest,2327.71,0,1.4464
+Tempe,Rural & Southern,Broadway & Dorsey,footpaths,alternative,tempe:footpaths:rural_southern:origin:alternative,2433.46,0,1.5121
+Tempe,Rural & Southern,Dorsey & Apache,footpaths,shortest,tempe:footpaths:rural_southern:dorsey_apache:shortest,3263.96,0,2.0281
+Tempe,Rural & Southern,Dorsey & Apache,footpaths,alternative,tempe:footpaths:rural_southern:dorsey_apache:alternative,3621.1,0,2.25
+Tempe,Rural & Southern,Broadway & McClintock,footpaths,shortest,tempe:footpaths:rural_southern:broadway_mcclintock:shortest,3017.64,0,1.8751
+Tempe,Rural & Southern,Broadway & McClintock,footpaths,alternative,tempe:footpaths:rural_southern:broadway_mcclintock:alternative,3095.77,0,1.9236
+Tempe,Rural & Southern,Church of the Epiphany,footpaths,shortest,tempe:footpaths:rural_southern:tempe_epiphany_point:shortest,4004.97,14.13,2.4974
+Tempe,Rural & Southern,Church of the Epiphany,footpaths,alternative,tempe:footpaths:rural_southern:tempe_epiphany_point:alternative,4337.24,14.13,2.7038
+Tempe,Dorsey & Apache,Broadway & Dorsey,footpaths,shortest,tempe:footpaths:dorsey_apache:origin:shortest,2325.19,0,1.4448
+Tempe,Dorsey & Apache,Broadway & Dorsey,footpaths,alternative,tempe:footpaths:dorsey_apache:origin:alternative,2360.22,0,1.4666
+Tempe,Dorsey & Apache,Rural & Southern,footpaths,shortest,tempe:footpaths:dorsey_apache:rural_southern:shortest,3263.96,0,2.0281
+Tempe,Dorsey & Apache,Rural & Southern,footpaths,alternative,tempe:footpaths:dorsey_apache:rural_southern:alternative,3621.1,0,2.25
+Tempe,Dorsey & Apache,Broadway & McClintock,footpaths,shortest,tempe:footpaths:dorsey_apache:broadway_mcclintock:shortest,1583.42,0,0.9839
+Tempe,Dorsey & Apache,Broadway & McClintock,footpaths,alternative,tempe:footpaths:dorsey_apache:broadway_mcclintock:alternative,1645.59,0,1.0225
+Tempe,Dorsey & Apache,Church of the Epiphany,footpaths,shortest,tempe:footpaths:dorsey_apache:tempe_epiphany_point:shortest,3495.54,14.13,2.1808
+Tempe,Dorsey & Apache,Church of the Epiphany,footpaths,alternative,tempe:footpaths:dorsey_apache:tempe_epiphany_point:alternative,3793.32,14.13,2.3658
+Tempe,Broadway & McClintock,Broadway & Dorsey,footpaths,shortest,tempe:footpaths:broadway_mcclintock:origin:shortest,818.65,0,0.5087
+Tempe,Broadway & McClintock,Broadway & Dorsey,footpaths,alternative,tempe:footpaths:broadway_mcclintock:origin:alternative,870.77,0,0.5411
+Tempe,Broadway & McClintock,Rural & Southern,footpaths,shortest,tempe:footpaths:broadway_mcclintock:rural_southern:shortest,3017.64,0,1.8751
+Tempe,Broadway & McClintock,Rural & Southern,footpaths,alternative,tempe:footpaths:broadway_mcclintock:rural_southern:alternative,3095.77,0,1.9236
+Tempe,Broadway & McClintock,Dorsey & Apache,footpaths,shortest,tempe:footpaths:broadway_mcclintock:dorsey_apache:shortest,1583.42,0,0.9839
+Tempe,Broadway & McClintock,Dorsey & Apache,footpaths,alternative,tempe:footpaths:broadway_mcclintock:dorsey_apache:alternative,1645.59,0,1.0225
+Tempe,Broadway & McClintock,Church of the Epiphany,footpaths,shortest,tempe:footpaths:broadway_mcclintock:tempe_epiphany_point:shortest,1918.97,14.13,1.2012
+Tempe,Broadway & McClintock,Church of the Epiphany,footpaths,alternative,tempe:footpaths:broadway_mcclintock:tempe_epiphany_point:alternative,2205.66,14.13,1.3793
+Tempe,Broadway & Dorsey,Rural & Southern,local_streets,shortest,tempe:local_streets:origin:rural_southern:shortest,2255.59,0,1.4016
+Tempe,Broadway & Dorsey,Rural & Southern,local_streets,alternative,tempe:local_streets:origin:rural_southern:alternative,2366.84,0,1.4707
+Tempe,Broadway & Dorsey,Dorsey & Apache,local_streets,shortest,tempe:local_streets:origin:dorsey_apache:shortest,2311.31,0,1.4362
+Tempe,Broadway & Dorsey,Dorsey & Apache,local_streets,alternative,tempe:local_streets:origin:dorsey_apache:alternative,2360.22,0,1.4666
+Tempe,Broadway & Dorsey,Broadway & McClintock,local_streets,shortest,tempe:local_streets:origin:broadway_mcclintock:shortest,818.65,0,0.5087
+Tempe,Broadway & Dorsey,Broadway & McClintock,local_streets,alternative,tempe:local_streets:origin:broadway_mcclintock:alternative,870.77,0,0.5411
+Tempe,Broadway & Dorsey,Church of the Epiphany,local_streets,shortest,tempe:local_streets:origin:tempe_epiphany_point:shortest,2727.43,10.71,1.7014
+Tempe,Broadway & Dorsey,Church of the Epiphany,local_streets,alternative,tempe:local_streets:origin:tempe_epiphany_point:alternative,2963.57,10.71,1.8481
+Tempe,Rural & Southern,Broadway & Dorsey,local_streets,shortest,tempe:local_streets:rural_southern:origin:shortest,2255.59,0,1.4016
+Tempe,Rural & Southern,Broadway & Dorsey,local_streets,alternative,tempe:local_streets:rural_southern:origin:alternative,2366.84,0,1.4707
+Tempe,Rural & Southern,Dorsey & Apache,local_streets,shortest,tempe:local_streets:rural_southern:dorsey_apache:shortest,3235.26,0,2.0103
+Tempe,Rural & Southern,Dorsey & Apache,local_streets,alternative,tempe:local_streets:rural_southern:dorsey_apache:alternative,3300.42,0,2.0508
+Tempe,Rural & Southern,Broadway & McClintock,local_streets,shortest,tempe:local_streets:rural_southern:broadway_mcclintock:shortest,3000.88,0,1.8647
+Tempe,Rural & Southern,Broadway & McClintock,local_streets,alternative,tempe:local_streets:rural_southern:broadway_mcclintock:alternative,3100.0,0,1.9263
+Tempe,Rural & Southern,Church of the Epiphany,local_streets,shortest,tempe:local_streets:rural_southern:tempe_epiphany_point:shortest,3986.67,10.71,2.4839
+Tempe,Rural & Southern,Church of the Epiphany,local_streets,alternative,tempe:local_streets:rural_southern:tempe_epiphany_point:alternative,4343.95,10.71,2.7059
+Tempe,Dorsey & Apache,Broadway & Dorsey,local_streets,shortest,tempe:local_streets:dorsey_apache:origin:shortest,2311.31,0,1.4362
+Tempe,Dorsey & Apache,Broadway & Dorsey,local_streets,alternative,tempe:local_streets:dorsey_apache:origin:alternative,2360.22,0,1.4666
+Tempe,Dorsey & Apache,Rural & Southern,local_streets,shortest,tempe:local_streets:dorsey_apache:rural_southern:shortest,3235.26,0,2.0103
+Tempe,Dorsey & Apache,Rural & Southern,local_streets,alternative,tempe:local_streets:dorsey_apache:rural_southern:alternative,3300.42,0,2.0508
+Tempe,Dorsey & Apache,Broadway & McClintock,local_streets,shortest,tempe:local_streets:dorsey_apache:broadway_mcclintock:shortest,1583.42,0,0.9839
+Tempe,Dorsey & Apache,Broadway & McClintock,local_streets,alternative,tempe:local_streets:dorsey_apache:broadway_mcclintock:alternative,1645.59,0,1.0225
+Tempe,Dorsey & Apache,Church of the Epiphany,local_streets,shortest,tempe:local_streets:dorsey_apache:tempe_epiphany_point:shortest,3488.98,10.71,2.1746
+Tempe,Dorsey & Apache,Church of the Epiphany,local_streets,alternative,tempe:local_streets:dorsey_apache:tempe_epiphany_point:alternative,3803.93,10.71,2.3703
+Tempe,Broadway & McClintock,Broadway & Dorsey,local_streets,shortest,tempe:local_streets:broadway_mcclintock:origin:shortest,818.65,0,0.5087
+Tempe,Broadway & McClintock,Broadway & Dorsey,local_streets,alternative,tempe:local_streets:broadway_mcclintock:origin:alternative,870.77,0,0.5411
+Tempe,Broadway & McClintock,Rural & Southern,local_streets,shortest,tempe:local_streets:broadway_mcclintock:rural_southern:shortest,3000.88,0,1.8647
+Tempe,Broadway & McClintock,Rural & Southern,local_streets,alternative,tempe:local_streets:broadway_mcclintock:rural_southern:alternative,3100.0,0,1.9263
+Tempe,Broadway & McClintock,Dorsey & Apache,local_streets,shortest,tempe:local_streets:broadway_mcclintock:dorsey_apache:shortest,1583.42,0,0.9839
+Tempe,Broadway & McClintock,Dorsey & Apache,local_streets,alternative,tempe:local_streets:broadway_mcclintock:dorsey_apache:alternative,1645.59,0,1.0225
+Tempe,Broadway & McClintock,Church of the Epiphany,local_streets,shortest,tempe:local_streets:broadway_mcclintock:tempe_epiphany_point:shortest,1918.19,10.71,1.1986
+Tempe,Broadway & McClintock,Church of the Epiphany,local_streets,alternative,tempe:local_streets:broadway_mcclintock:tempe_epiphany_point:alternative,2205.66,10.71,1.3772
