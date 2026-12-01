@@ -2,6 +2,8 @@
 
 A cooling site can be close on a map and still be hard to reach before closing. This project compares walking routes and arrival times for a set of intersections and heat-relief destinations. The Tempe examples start near Broadway Road and Dorsey Lane.
 
+![Preview of the site](phoenix-tempe-heat-relief-preview.gif)
+
 ## Try the map
 
 Clone or download this repository and open [index.html](index.html) in a browser. The map and sample trips work offline.
